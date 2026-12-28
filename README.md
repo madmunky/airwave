@@ -16,12 +16,24 @@ Airwave comes without any channels. You add the playlist and guide addresses tha
 
 It needs Android 7 or later. Fire TV models that run Vega OS can't install it. You can see which one you have in Settings > My Fire TV > About.
 
+## Install on Windows
+
+Download [Airwave-Setup.exe](https://github.com/madmunky/airwave/releases/latest/download/Airwave-Setup.exe) and open it. It needs 64-bit Windows 10 or 11, and no administrator.
+
+Windows may say that it doesn't know this app, because the installer has no paid certificate. If you want to go on, choose **More info**, then **Run anyway**.
+
+## New versions
+
+Airwave looks for new versions by itself and downloads them. On Windows, a new version goes in when you close Airwave. On a TV, Airwave tells you and your TV asks you to confirm. The first time, the TV also asks you to let Airwave install apps. Turn that on, then open Airwave again.
+
+You can look for a new version yourself in Settings.
+
 ## Use your phone as the remote
 
 Open Settings in Airwave and scan the code with your phone. The phone has to be on the same Wi-Fi. It becomes the remote and the keyboard, and shows the TV guide.
 
 ## Early version
 
-Live TV, the guide, favourites and reminders work. Films, series and search are still to come.
+On TV, live TV, the guide, favourites and reminders work. Films, series, search and VPN are still to come there. The Windows version has them.
 
 Open-source software in Airwave is listed in [LICENCES.md](LICENCES.md).

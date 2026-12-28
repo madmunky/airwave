@@ -1,6 +1,28 @@
 # Open-source software in Airwave
 
-Airwave for TV contains the software below. Thank you to everyone who made it.
+Airwave contains the software below, first for Windows and then for TV. Thank you to everyone who made it.
+
+## Airwave for Windows
+
+| Software | Licence |
+| --- | --- |
+| mpv 0.42.0, with FFmpeg, libplacebo and other libraries | GPL-2.0 or later, and GPL-3.0 |
+| wireproxy 1.1.3 | ISC |
+| Electron 45.8.2 and Chromium | MIT and others, in `LICENSE` and `LICENSES.chromium.html` in the Airwave folder |
+| react and react-dom 19 | MIT, the same text as under TV |
+| Installer made with NSIS 3 | zlib |
+
+mpv is a separate program that Airwave starts to show the picture. It is the unchanged official build of the mpv project, and you may share and change it under the terms of the GPL. The licence texts are in the [licences](licences) folder. Its source code:
+
+- mpv 0.42.0, with the files its build uses: <https://github.com/mpv-player/mpv/tree/v0.42.0>
+- FFmpeg, version 7cb5051: <https://gitlab.freedesktop.org/gstreamer/meson-ports/ffmpeg/-/commit/7cb5051>
+- libplacebo 7.387.0: <https://code.videolan.org/videolan/libplacebo>
+- The script that made the build, with the address of every other library in it: <https://github.com/mpv-player/mpv/blob/v0.42.0/ci/build-win32.ps1>
+- The build that is included: <https://github.com/mpv-player/mpv/releases/tag/v0.42.0>
+
+wireproxy's source is at <https://github.com/windtf/wireproxy/tree/v1.1.3>, and its licence is [here](licences/wireproxy.txt).
+
+## Airwave for TV
 
 | Software | Licence |
 | --- | --- |
