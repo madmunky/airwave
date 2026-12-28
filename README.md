@@ -34,6 +34,6 @@ Open Settings in Airwave and scan the code with your phone. The phone has to be 
 
 ## Early version
 
-On TV, live TV, the guide, favourites and reminders work. Films, series, search and VPN are still to come there. The Windows version has them.
+On TV, live TV, the guide, films, series, favourites and reminders work. The watch history, one search across everything, signal statistics and VPN are still to come there. The Windows version has them.
 
 Open-source software in Airwave is listed in [LICENCES.md](LICENCES.md).
