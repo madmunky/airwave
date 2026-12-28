@@ -35,6 +35,10 @@ wireproxy's source is at <https://github.com/windtf/wireproxy/tree/v1.1.3>, and 
 | Kotlin standard library | Apache-2.0 |
 | OkHttp and Okio | Apache-2.0 |
 | Fresco, SoLoader and Yoga | MIT |
+| WireGuard tunnel library for Android 1.0.20260102 | Apache-2.0 |
+| wireguard-go, inside of that library | MIT |
+| Go and its network libraries, inside of that library | BSD-3-Clause |
+| desugar_jdk_libs 2.1.5 | GPL-2.0 with the Classpath Exception |
 
 The Apache Licence 2.0 is at <https://www.apache.org/licenses/LICENSE-2.0>. Hermes, Fresco, SoLoader and Yoga are copyright (c) Meta Platforms, Inc. and affiliates, under the same MIT terms as React below.
 
@@ -141,3 +145,41 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## wireguard-go
+
+Copyright (C) 2017-2025 WireGuard LLC. All Rights Reserved. Under the same MIT terms as React above. Source: <https://git.zx2c4.com/wireguard-go>
+
+## Go
+
+```text
+Copyright 2009 The Go Authors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google LLC nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+desugar_jdk_libs' source is at <https://github.com/google/desugar_jdk_libs>, and its licence is [here](licences/GPL-2.txt), with the exception that programs may be linked with it under terms of their own.

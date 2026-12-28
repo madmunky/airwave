@@ -30,10 +30,10 @@ You can look for a new version yourself in Settings.
 
 ## Use your phone as the remote
 
-Open Settings in Airwave and scan the code with your phone. The phone has to be on the same Wi-Fi. It becomes the remote and the keyboard, and shows the TV guide.
+Open Settings in Airwave and scan the code with your phone. The phone has to be on the same Wi-Fi. It becomes the remote and the keyboard, and shows the TV guide, movies and series.
 
-## Early version
+## If you see "Buffering" on your TV
 
-On TV, live TV, the guide, films, series, favourites and reminders work. The watch history, one search across everything, signal statistics and VPN are still to come there. The Windows version has them.
+Airwave gives channels that stutter more time by itself. To set it yourself, open Settings > Playback > Buffer and choose 10 seconds or more. Channels then open slower, but run steadier.
 
 Open-source software in Airwave is listed in [LICENCES.md](LICENCES.md).
