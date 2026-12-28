@@ -26,7 +26,7 @@ Windows may say that it doesn't know this app, because the installer has no paid
 
 Airwave looks for new versions by itself and downloads them. On Windows, a new version goes in when you close Airwave. On a TV, Airwave tells you and your TV asks you to confirm. The first time, the TV also asks you to let Airwave install apps. Turn that on, then open Airwave again.
 
-You can look for a new version yourself in Settings.
+You can look for a new version yourself in Settings. What each version brought is in [RELEASES.md](RELEASES.md).
 
 ## Use your phone as the remote
 
