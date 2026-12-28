@@ -8,9 +8,9 @@ Airwave comes without any channels. You add the playlist and guide addresses tha
 
 1. Install the **Downloader** app from your TV's app store.
 2. In your TV's settings, allow Downloader to install unknown apps.
-3. In Downloader, open this address:
+3. In Downloader, enter the code **8477686**.
 
-   `https://github.com/madmunky/airwave/releases/latest/download/Airwave.apk`
+   It opens `https://github.com/madmunky/airwave/releases/latest/download/Airwave.apk`, which always holds the newest version.
 
 4. Choose **Install**.
 
