@@ -1,5 +1,13 @@
 # What is new in Airwave
 
+## 0.5.3
+
+2026-12-29
+
+**Mac**
+
+- Channels and films play with another build of the video player, made of free software that may be shared together with Airwave.
+
 ## 0.5.2
 
 2026-12-29

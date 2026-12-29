@@ -26,12 +26,30 @@ wireproxy's source is at <https://github.com/windtf/wireproxy/tree/v1.1.3>, and 
 
 | Software | Licence |
 | --- | --- |
-| mpv 0.42.0, with FFmpeg, libplacebo and other libraries | GPL-2.0 or later, and GPL-3.0 |
+| mpv 0.42.0, built without its GPL parts | LGPL-2.1 or later |
+| FFmpeg 9.1, built without its GPL parts | LGPL-3.0 or later |
+| libplacebo 7.387.0, FriBidi, libbluray 1.4.0, GnuTLS 3.8.11 | LGPL-2.1 or later |
+| GMP, Nettle and Hogweed | LGPL-3.0 or later |
+| uchardet 0.0.8 | MPL-1.1, or LGPL-2.1 or later |
+| OpenSSL 3.3.5, MoltenVK 1.4.2, shaderc 2025.5 | Apache-2.0 |
+| libass 0.17.5 | ISC |
+| FreeType | FreeType Licence |
+| HarfBuzz, Little CMS 2.17, libdovi 3.3.2, LuaJIT 2.1 | MIT |
+| libunibreak | zlib |
+| dav1d 1.5.3 | BSD-2-Clause |
+| uavs3d 1.2.1 | BSD-3-Clause |
 | wireproxy 1.1.3 | ISC |
 | Electron 45.8.2 and Chromium | MIT and others |
 | react and react-dom 19 | MIT, the same text as under TV |
 
-mpv is the official build of the mpv project for macOS, turned into a library that Airwave loads. You may share and change it under the terms of the GPL. Its source code is at <https://github.com/mpv-player/mpv/tree/v0.42.0>, the script that made the build is at <https://github.com/mpv-player/mpv/blob/v0.42.0/ci/build-macos.sh>, and the build itself is at <https://github.com/mpv-player/mpv/releases/tag/v0.42.0>.
+mpv and the libraries it uses come from MPVKit 1.1.1, and are together in one file of their own: `Airwave.app/Contents/Resources/app/desktop-test/vendor/mpv/libmpv.dylib`. You may change them, and put your own build of that file in its place. Sign the app again after that, with `codesign -f --deep -s - Airwave.app`. The licence texts are in the [licences](licences) folder. The source code:
+
+- MPVKit 1.1.1, with the changes to mpv and the scripts that build everything: <https://github.com/mpvkit/MPVKit/tree/1.1.1>
+- mpv 0.42.0: <https://github.com/mpv-player/mpv/tree/v0.42.0>
+- FFmpeg 9.1: <https://github.com/FFmpeg/FFmpeg/tree/n9.1>
+- The other libraries, each with its script and the address of its source: <https://github.com/mpvkit>
+
+Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.
 
 ## Airwave for TV
 
