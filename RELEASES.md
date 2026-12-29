@@ -1,5 +1,14 @@
 # What is new in Airwave
 
+## 0.5.2
+
+2026-12-29
+
+**Mac**
+
+- Airwave is there for the Mac, with an Apple processor and macOS 27.
+- You can always look for a new version under About, and Airwave installs it by itself. If macOS does not allow that, you get a button to download it.
+
 ## 0.5.1
 
 2026-12-29

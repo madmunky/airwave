@@ -1,6 +1,6 @@
 # Open-source software in Airwave
 
-Airwave contains the software below, first for Windows and then for TV. Thank you to everyone who made it.
+Airwave contains the software below, for Windows, Mac and TV. Thank you to everyone who made it.
 
 ## Airwave for Windows
 
@@ -21,6 +21,17 @@ mpv is a separate program that Airwave starts to show the picture. It is the unc
 - The build that is included: <https://github.com/mpv-player/mpv/releases/tag/v0.42.0>
 
 wireproxy's source is at <https://github.com/windtf/wireproxy/tree/v1.1.3>, and its licence is [here](licences/wireproxy.txt).
+
+## Airwave for Mac
+
+| Software | Licence |
+| --- | --- |
+| mpv 0.42.0, with FFmpeg, libplacebo and other libraries | GPL-2.0 or later, and GPL-3.0 |
+| wireproxy 1.1.3 | ISC |
+| Electron 45.8.2 and Chromium | MIT and others |
+| react and react-dom 19 | MIT, the same text as under TV |
+
+mpv is the official build of the mpv project for macOS, turned into a library that Airwave loads. You may share and change it under the terms of the GPL. Its source code is at <https://github.com/mpv-player/mpv/tree/v0.42.0>, the script that made the build is at <https://github.com/mpv-player/mpv/blob/v0.42.0/ci/build-macos.sh>, and the build itself is at <https://github.com/mpv-player/mpv/releases/tag/v0.42.0>.
 
 ## Airwave for TV
 
