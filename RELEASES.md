@@ -1,5 +1,27 @@
 # What is new in Airwave
 
+## 0.7.2
+
+2026-12-29
+
+**Every version**
+
+- When Airwave comes back, a small notice shows what it is doing: connecting to the VPN, and then opening what you were watching.
+- After the VPN is back, a channel gets a moment to open before Airwave says that something is wrong with it.
+
+**Mac**
+
+- Something not loading? Airwave tests the connection and says what is wrong: the VPN, your provider or only this channel.
+- A VPN that says it is connected while nothing comes through is connected again by itself.
+- A clearer start: sign in to your account, or set up a playlist. After signing in you see each step, until your channels are there.
+- Sign out also lets you start again from the first screen. It is under Settings, Sync, and says first what goes from this Mac.
+- Airwave is free for 7 days on each device. After that it needs a licence to play. Enter a key once under Settings, Licence, and signed in to sync it goes for all your devices.
+- Signed in to sync, the service now keeps your email address, so we can help when something is wrong with your licence. What you watch and your playlists stay encrypted.
+- History brings your devices together, and shows on which one you watched something.
+- Sort movies and series by release date, rating, when they were added, or from A to Z.
+- Fill in missing dates, ratings and descriptions of series from TVmaze. Turn it on in Settings.
+- Something wrong? Choose Bug in the side bar and say what happened. You decide whether the log goes along, and can read it first.
+
 ## 0.7.1
 
 2026-12-29
