@@ -1,5 +1,16 @@
 # What is new in Airwave
 
+## 0.6.0
+
+2026-12-29
+
+**TV and Windows**
+
+- Airwave is free for 7 days on each device. After that it needs a licence to play, for 1, 3 or 6 months, a year or life. Everything you set up stays.
+- Enter a licence key once under Settings, Licence. Signed in to sync, it goes for all your devices.
+- History shows on which device you watched something, once you are signed in to sync.
+- The histories of your devices now come together completely, with the names of episodes. What you remove on one device goes from the others too.
+
 ## 0.5.4
 
 2026-12-29
