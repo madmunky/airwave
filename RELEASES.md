@@ -1,5 +1,18 @@
 # What is new in Airwave
 
+## 0.5.4
+
+2026-12-29
+
+**Every version**
+
+- Looking for a new version works better with the VPN on: Airwave tries again by itself, and says what to do when it cannot be reached.
+- With FastestVPN, Airwave asks a second name server when the first one gives no answer. That goes through the VPN too.
+
+**TV**
+
+- After typing on your phone, the remote works again at once. Before, it could seem stuck when the keyboard was open on the TV.
+
 ## 0.5.3
 
 2026-12-29
