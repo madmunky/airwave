@@ -1,5 +1,32 @@
 # What is new in Airwave
 
+## 0.7.0
+
+2026-12-29
+
+**TV and Windows and Android phones and tablets**
+
+- A clearer start: sign in to your account, or set up a playlist. After signing in you see each step, until your channels are there.
+- Signed in to sync, the service now keeps your email address, so we can help when something is wrong with your licence. What you watch and your playlists stay encrypted.
+- Fill in missing dates, ratings and descriptions of series from TVmaze. Turn it on in Settings.
+- Something wrong? Choose Bug in the side bar and say what happened. You decide whether the log goes along, and can read it first.
+- Sort movies and series by release date, rating, when they were added, or from A to Z.
+- A detailed log, under Settings, About, helps to find a problem that is hard to catch.
+
+**Android phones and tablets**
+
+- Email and password are on one page, so your password manager can fill them in.
+- Airwave now has screens for Android phones and tablets. It is the same app as on the TV, and picks the right ones by itself.
+- Download movies, episodes or a whole season, and watch them without a connection. Airwave has to stay open while it downloads.
+
+**TV**
+
+- The Airwave tile on the home screen of your TV is now red from edge to edge.
+
+**TV and Android phones and tablets**
+
+- A large playlist loads with less memory, and Airwave tries again when the connection breaks off. When it still fails, it says why.
+
 ## 0.6.0
 
 2026-12-29

@@ -1,6 +1,6 @@
 # Airwave
 
-A TV app for your own IPTV playlist, with a full TV guide. This page holds the finished app files only.
+An app for your own IPTV playlist, with a full TV guide. This page holds the finished app files only.
 
 Airwave comes without any channels. You add the playlist and guide addresses that your provider gave you.
 
@@ -15,6 +15,10 @@ Airwave comes without any channels. You add the playlist and guide addresses tha
 4. Choose **Install**.
 
 It needs Android 7 or later. Fire TV models that run Vega OS can't install it. You can see which one you have in Settings > My Fire TV > About.
+
+## Install on an Android phone or tablet
+
+Open [Airwave.apk](https://github.com/madmunky/airwave/releases/latest/download/Airwave.apk) on your phone or tablet, and allow your browser to install it when Android asks. It needs Android 7 or later. This is new, so tell us what doesn't work.
 
 ## Install on Windows
 
@@ -32,7 +36,7 @@ It needs a Mac with an Apple processor and macOS 27. It is new, so tell us what 
 
 ## New versions
 
-Airwave looks for new versions by itself and downloads them. On Windows and Mac, a new version goes in when you close Airwave. If macOS doesn't allow that, Airwave gives you a button to download it. On a TV, Airwave tells you and your TV asks you to confirm. The first time, the TV also asks you to let Airwave install apps. Turn that on, then open Airwave again.
+Airwave looks for new versions by itself and downloads them. On Windows and Mac, a new version goes in when you close Airwave. If macOS doesn't allow that, Airwave gives you a button to download it. On a TV, phone or tablet with Android, Airwave tells you and the device asks you to confirm. The first time, it also asks you to let Airwave install apps. Turn that on, then open Airwave again.
 
 You can look for a new version yourself in Settings. What each version brought is in [RELEASES.md](RELEASES.md).
 
