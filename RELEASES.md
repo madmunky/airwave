@@ -1,5 +1,23 @@
 # What is new in Airwave
 
+## 0.5.1
+
+2026-12-29
+
+**TV and Windows**
+
+- Anyone can create a sync account now, with only an email address and a password. The invite code is gone.
+- After signing in on a new device, channels that fail to load the first time are tried again by themselves.
+- Airwave says so when another of your devices gets in the way, such as with the same VPN login. It names that device and lets you use Airwave here instead. Choose under Sync how many may play at the same time. Both devices need this version.
+
+**Windows**
+
+- The start page shows how far sync, the VPN and your channels are, with a button for each.
+
+**TV**
+
+- The TV lets go of the VPN when you leave Airwave, so your other devices can use it. There is a Close button in the side bar too.
+
 ## 0.5.0
 
 2026-12-28
@@ -11,7 +29,7 @@
 
 **TV and Windows**
 
-- Sync keeps favourites, Continue watching, history, reminders and settings the same on all your devices, also away from home. Everything is encrypted. You need an invite code to make an account.
+- Sync keeps favourites, Continue watching, history, reminders and settings the same on all your devices, also away from home. Everything is encrypted.
 - Set up a new device by signing in: your playlists, VPN and settings come by themselves. Turn on Share playlists too on the device that has them.
 - Sign in by scanning a code with your phone, so there is nothing to type on the TV.
 
