@@ -1,5 +1,31 @@
 # What is new in Airwave
 
+## 0.7.1
+
+2026-12-29
+
+**Android phones and tablets**
+
+- Downloads is now in the menu. Watch what you downloaded there without a connection, and delete one, the ones you watched, or everything.
+- A download from another playlist plays too, and a downloaded movie goes on when another device takes over.
+- Pinch the picture to zoom in, and move it with two fingers. Choose Normal size to go back.
+- Slide up or down on the left of the picture for the volume, and on the right for the brightness.
+- The player shows the channel, what is on now and next, and whether you are on the VPN.
+
+**TV and Windows and Android phones and tablets**
+
+- When something does not load, Airwave now tests the connection and says what is wrong: the VPN, your provider or only this channel. The statistics show it too.
+- A VPN that says it is connected while nothing comes through is connected again by itself, and what you watched goes on.
+- Sign out now also lets you start again from the first screen. It is under Settings, Sync, and says first what goes from this device.
+
+**iPhone and iPad**
+
+- Leave Airwave and it lets go of the VPN, so another device can use it. It connects again when you come back.
+
+**TV**
+
+- The controls show when you are on the VPN.
+
 ## 0.7.0
 
 2026-12-29
