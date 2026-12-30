@@ -1,5 +1,14 @@
 # What is new in Airwave
 
+## 0.7.5
+
+2026-12-30
+
+**Every version**
+
+- A film or episode that your provider turns away is tried for longer before Airwave gives up, as providers can go on counting your last stream for a while.
+- When something does not play, Airwave says what your provider answered: that it refused, hung up, no longer has it, or has a problem of its own.
+
 ## 0.7.4
 
 2026-12-30
