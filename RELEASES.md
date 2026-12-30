@@ -1,5 +1,14 @@
 # What is new in Airwave
 
+## 0.7.6
+
+2026-12-30
+
+**Every version**
+
+- Changing channels, or going to a film or episode, works better with providers that allow one stream: Airwave closes the last one first, and learns how long your provider needs before the next.
+- Several pictures at once is gone, as nearly every provider allows only one stream.
+
 ## 0.7.5
 
 2026-12-30
