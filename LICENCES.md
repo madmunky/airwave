@@ -60,7 +60,9 @@ Portions of this software are copyright (c) The FreeType Project (www.freetype.o
 | react-native-svg 15.16.2 | MIT |
 | scheduler 0.27.0 | MIT |
 | Hermes | MIT |
-| AndroidX and Media3 1.8.0 | Apache-2.0 |
+| AndroidX and Media3 1.8.0, with MediaRouter 1.8.0 | Apache-2.0 |
+| Google Cast framework 22.3.1 and Google Play services, for casting from a phone or tablet | Google's own, the [Android Software Development Kit License](https://developer.android.com/studio/terms.html). Not open source |
+| Google DataTransport and Firebase encoders, which come with it | Apache-2.0 |
 | Kotlin standard library | Apache-2.0 |
 | OkHttp and Okio | Apache-2.0 |
 | Fresco, SoLoader and Yoga | MIT |

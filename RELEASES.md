@@ -1,5 +1,76 @@
 # What is new in Airwave
 
+## 0.7.3
+
+2026-12-30
+
+**Every version**
+
+- When an episode ends, you see a picture of the next one, which plays after 10 seconds. Choose Play now to start it at once, or Cancel to stay.
+- Have a Plex server? Add it with a code that you enter on Plex’s own page, and its movies and series are in Airwave.
+- No playlist? Airwave now also works with only your Plex, Jellyfin or Emby server.
+- Setting up a VPN is easier. Choose yours, such as NordVPN, Surfshark, Proton VPN or Mullvad, and Airwave says step by step what it needs.
+- Episodes without a name, story or picture get them from TVmaze, when you have that turned on.
+- Episodes you have watched now have a tick on their picture, so you see at once where you were.
+- An episode that stops loading halfway no longer counts as watched.
+- What you change about your channels goes along to your other devices when you are signed in.
+- Got a server, a username and a password from your provider? Choose Xtream login when you add a playlist.
+- Each picture uses one connection of your provider, so Airwave shows as many as your subscription allows.
+- Choose More information to read about the show, movie or episode that is on. It comes from TVmaze and Wikipedia, which only get its name and episode.
+
+**Windows and Mac**
+
+- Your channels, your way: rename a channel, move it, or put two channels together as one. Right click a channel, or press X in the guide.
+- Categories too: give one another name or place. Right click it and choose Edit category.
+- Click the picture to pause, and click again to go on. A double click still fills the screen.
+- The VPN label no longer touches the title.
+- Have a Jellyfin or Emby server? Sign in to it under Settings, Playlists and guide, and its movies and series appear next to those of your playlist.
+- Watch up to four channels at once, or a channel next to a movie. Press P while you watch, or right click a channel and choose Show next to what is on. Click a picture to hear it.
+- When another device takes over, a channel with several versions now really stops here, so the two no longer push each other off.
+
+**TV**
+
+- Your channels, your way: rename a channel, move it, or put two channels together as one. Hold OK on a channel. Favourites are in that menu too.
+- Categories too: give one another name or place. Hold OK on it, also under Movies and Series.
+- Watch up to four channels at once, or a channel next to a movie. Choose Add a picture while you watch, or hold OK on a channel. The arrows choose which one you hear.
+- With the VPN on, the code for using your phone as the remote now leads to your TV.
+
+**Android phones and tablets**
+
+- Your channels, your way: rename a channel, move it, or put two channels together as one. Hold your finger on a channel.
+- Categories too: give one another name or place. Hold your finger on it in the list of categories.
+- Watch on the big TV: press the cast button in the player and choose a TV with Chromecast. Everything still goes through this device, so also through the VPN.
+- Watch up to four channels at once, or a channel next to a movie. Choose Add a picture while you watch, or hold your finger on a channel. Tap a picture to hear it.
+- Going back, with the button or by swiping, works again on phones and tablets.
+- The keyboard no longer covers part of the box you are typing in.
+- Leave Airwave while something plays, and it goes on in a small picture over your other apps. Turn that off in Settings, under Playback.
+
+**iPhone and iPad**
+
+- Watch on the big TV: press the cast button in the player and choose a TV with AirPlay. Everything still goes through this device, so also through the VPN.
+- Floating picture, in the player, shows what plays in a small picture over your other apps.
+- On iPhone Duo the menu is on the right, under the clock, and at the bottom when you hold it upright.
+
+**TV and Android phones and tablets**
+
+- Have a Jellyfin or Emby server? Sign in to it under Settings, Playlists, and its movies and series appear next to those of your playlist.
+
+**Windows**
+
+- Windows now shows the channel’s logo and the show in its own media display, instead of a number. Its buttons and the media keys pause and change the channel.
+
+**Mac**
+
+- Now Playing on the Mac shows the channel’s logo and the show. Its buttons and the media keys pause and change the channel.
+
+**Android phones and tablets and TV**
+
+- Under Settings, Sync, your whole email address now fits on one line.
+
+**Windows and Mac and TV and Android phones and tablets**
+
+- Report a bug has moved from the menu to Settings.
+
 ## 0.7.2
 
 2026-12-29
