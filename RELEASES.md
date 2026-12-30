@@ -1,5 +1,21 @@
 # What is new in Airwave
 
+## 0.7.4
+
+2026-12-30
+
+**Every version**
+
+- A live channel is only in your history once you have watched it for more than 10 minutes, so going through the channels no longer fills it up.
+
+**Mac**
+
+- Channels that come in short pieces (HLS) open again, also when the provider does not say how long its list is.
+
+**iPhone and iPad**
+
+- The menu on an iPhone Duo no longer starts under the clock.
+
 ## 0.7.3
 
 2026-12-30
