@@ -1,5 +1,22 @@
 # What is new in Airwave
 
+## 0.7.7
+
+2026-12-30
+
+**Every version**
+
+- The VPN stays connected while you change channels, or when a channel, film or episode is slow to open. Airwave only connects it again when the VPN server itself stops answering.
+- When your provider refuses a channel, film or episode, Airwave shows the error, such as 401 for not authorised, and tells you while it is still trying.
+- Airwave goes on trying in the background, one try at a time, and starts playing by itself once your provider lets it.
+- Changing channels is quick again. When one of your provider's servers hung up, Airwave used to wait a few seconds before every channel after that.
+- When you open Airwave while another of your devices uses the same VPN login, it asks whether you want to use it here before it opens the VPN. For devices signed in to the same account.
+
+**Windows and Mac**
+
+- A film or episode that stops loading before the picture is there is asked for again after 8 seconds, not after 28.
+- The line with the next show no longer covers the buttons of the player.
+
 ## 0.7.6
 
 2026-12-30
