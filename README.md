@@ -26,17 +26,9 @@ Download [Airwave-Setup.exe](https://github.com/madmunky/airwave/releases/latest
 
 Windows may say that it doesn't know this app, because the installer has no paid certificate. If you want to go on, choose **More info**, then **Run anyway**.
 
-## Install on a Mac
-
-It needs a Mac with an Apple processor and macOS 27. It is new, so tell us what doesn't work.
-
-1. Download [Airwave-Mac.zip](https://github.com/madmunky/airwave/releases/latest/download/Airwave-Mac.zip) and open it.
-2. Drag **Airwave** to your **Applications** folder, and open it from there.
-3. macOS stops it the first time, because the app has no paid certificate. If you want to go on, open **System Settings > Privacy & Security** and choose **Open Anyway**.
-
 ## New versions
 
-Airwave looks for new versions by itself and downloads them. On Windows and Mac, a new version goes in when you close Airwave. If macOS doesn't allow that, Airwave gives you a button to download it. On a TV, phone or tablet with Android, Airwave tells you and the device asks you to confirm. The first time, it also asks you to let Airwave install apps. Turn that on, then open Airwave again.
+Airwave looks for new versions by itself and downloads them. On Windows, a new version goes in when you close Airwave. On a TV, phone or tablet with Android, Airwave tells you and the device asks you to confirm. The first time, it also asks you to let Airwave install apps. Turn that on, then open Airwave again.
 
 You can look for a new version yourself in Settings. What each version brought is in [RELEASES.md](RELEASES.md).
 
