@@ -10,6 +10,7 @@ Airwave contains the software below, for Windows, Mac and TV. Thank you to every
 | wireproxy 1.1.3 | ISC |
 | Electron 45.8.2 and Chromium | MIT and others, in `LICENSE` and `LICENSES.chromium.html` in the Airwave folder |
 | react and react-dom 19 | MIT, the same text as under TV |
+| flag-icons 7.10.0, the flags of countries | MIT, [its licence](licences/flag-icons.txt) |
 | Installer made with NSIS 3 | zlib |
 
 mpv is a separate program that Airwave starts to show the picture. It is the unchanged official build of the mpv project, and you may share and change it under the terms of the GPL. The licence texts are in the [licences](licences) folder. Its source code:
@@ -36,6 +37,7 @@ wireproxy's source is at <https://github.com/windtf/wireproxy/tree/v1.1.3>, and 
 | FreeType | FreeType Licence |
 | HarfBuzz, Little CMS 2.17, libdovi 3.3.2, LuaJIT 2.1 | MIT |
 | libunibreak | zlib |
+| flag-icons 7.10.0, the flags of countries | MIT, [its licence](licences/flag-icons.txt) |
 | dav1d 1.5.3 | BSD-2-Clause |
 | uavs3d 1.2.1 | BSD-3-Clause |
 | wireproxy 1.1.3 | ISC |

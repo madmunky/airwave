@@ -1,5 +1,67 @@
 # What is new in Airwave
 
+## 0.7.8
+
+2026-12-31
+
+**Every version**
+
+- Sign in to your VPN and choose a server in Airwave: NordVPN with a token, Mullvad with your account number, and Surfshark with your key, as you already could with FastestVPN.
+- If you already use a file from NordVPN, Mullvad, Surfshark or Windscribe, all of their servers appear by themselves.
+- Your VPN is no longer shared between your devices. You set it up once on each of them, and your devices keep the VPN they have now.
+- After signing in on a new device, Airwave asks you to set up your VPN before it loads your channels, and no channel starts by itself.
+- When you choose to use Airwave on another device, your provider now hears that the channel here has stopped, so it no longer counts both.
+- Type to find a VPN server, and see the flag of its country.
+- When you go from a channel to a film or episode and your provider still counts the channel, Airwave says that it waits for that, instead of showing an error or looking for a problem.
+- When something does not play, the log you can send with a bug report now says why, and whether the VPN and your provider still answered.
+- Detailed log in Settings now writes down every step of playing and of the VPN: what was asked, what your provider answered, and why the VPN dropped or connected again.
+- When a provider answers that it is too busy just after you change channels, Airwave waits a moment before it asks again.
+
+**Windows and Mac and TV and Android phones and tablets**
+
+- Adult channels, movies and series no longer appear on Home or in the history, also after you enter your PIN.
+
+**Windows and TV and Android phones and tablets**
+
+- You can now look through your playlists, history, favourites and reminders on airwave.org.uk/account, and change or remove them there. Sign in with your Airwave account.
+- On that page you can also rename, move and join the channels of a playlist, and rename and move its categories. Switch on Share playlists too, in Settings under Sync, on a device with the playlist.
+
+**Windows**
+
+- Channels that you change on another device now change here straight away, not only after a restart.
+
+**TV and Windows and Mac**
+
+- Set up your VPN on a TV or computer by scanning a code with your phone. You fill in your account there, and choose a server on the big screen.
+- The code on the first screen now signs you in with your phone. Without an account, you can make one there too.
+
+**Windows and Mac and Android phones and tablets**
+
+- Copy your NordVPN token, come back, and Airwave fills it in and signs in by itself. You can also paste it yourself.
+
+**iPhone and iPad**
+
+- Paste your NordVPN token and sign in with one tap.
+- When one of your provider's servers hangs up or stays silent, Airwave tries another one, as it already did on Windows.
+- Coming back to Airwave no longer sometimes stays at connecting to the VPN.
+
+**Android phones and tablets**
+
+- You can make an account on the first screen.
+
+**Windows and Mac**
+
+- Removing a playlist just after it loaded no longer shows a strange error.
+- The steps for setting up a VPN have their numbers again.
+
+**TV and Android phones and tablets**
+
+- Airwave no longer says that your provider does not answer when it did a moment ago.
+
+**Mac**
+
+- When your provider hangs up without sending a channel, Airwave now says so here too.
+
 ## 0.7.7
 
 2026-12-30
