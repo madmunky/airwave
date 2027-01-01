@@ -1,5 +1,23 @@
 # What is new in Airwave
 
+## 0.7.10
+
+2027-01-01
+
+**Every version**
+
+- Sort channels: put one country first, such as the UK, with main channels like BBC One and ITV1 at the top. Choose it in the TV guide or in Settings. The order of your provider stays as it was until you change it.
+- British and American channels with the same name are no longer put together when only their category says which country they are from, so each stays in its own place in the list.
+
+**Windows and Mac and TV and Android phones and tablets**
+
+- Choose your subtitle language in Settings, under Playback. Channels that have several then start with that one.
+
+**Windows and Mac**
+
+- Going back from a movie or series takes you to where you were in the list, also after watching it.
+- The picture follows much more smoothly while you make the window larger or smaller.
+
 ## 0.7.9
 
 2027-01-01
