@@ -1,5 +1,40 @@
 # What is new in Airwave
 
+## 0.7.11
+
+2027-01-01
+
+**Every version**
+
+- Search now shows the category of every movie and series under its name, so you can tell copies of the same film apart.
+
+**Windows and TV and Android phones and tablets**
+
+- Buy a licence from inside Airwave, in Settings under Licence. You pay with PayPal, and Airwave then starts by itself without a key. On a TV you scan a code with your phone.
+
+**Mac**
+
+- Try Airwave free for 7 days, and buy a licence through Apple in Settings, under Licence. It goes for all your devices once you sign in.
+
+**Windows and Mac and TV and Android phones and tablets**
+
+- Movies and series with several sound tracks now start in English. Choose another language in Settings, under Playback.
+- Change the language with the Sound button while watching a movie or series. Airwave remembers it for that title, also for the next episodes.
+- Missing pictures of episodes are now looked up online by themselves, at TVmaze. You can switch that off in Settings.
+- Mark a movie or series as unwatched with a button on its own page. For an episode, hold it or right-click it.
+
+**TV**
+
+- The icon on a Fire TV is no longer squashed. Fire TV only shows the new one after Airwave was removed and installed again.
+
+**Windows and Mac**
+
+- The edge of the first poster in a row is no longer cut off when you point at it.
+
+**iPhone and iPad**
+
+- The volume now shows over the picture when you press the volume buttons of your iPhone or iPad.
+
 ## 0.7.10
 
 2027-01-01
