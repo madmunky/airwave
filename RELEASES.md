@@ -1,5 +1,26 @@
 # What is new in Airwave
 
+## 0.7.12
+
+2027-01-01
+
+**iPhone and iPad**
+
+- The clock, wifi and battery now go away while the picture fills the screen.
+- An iPhone Duo or iPad on its side now has the full screen button too. It brings the clock back over the picture, or hides it again.
+
+**Android phones and tablets**
+
+- The full screen button is now also there when you hold your phone or tablet on its side. It brings the clock back over the picture, or hides it again.
+
+**TV and Android phones and tablets**
+
+- Movies and series no longer stop working with an error about a closed database. If their list is ever damaged, Airwave loads it again by itself.
+
+**Windows**
+
+- Nothing changed on Windows. It only gets the same number as the other versions.
+
 ## 0.7.11
 
 2027-01-01
