@@ -1,5 +1,17 @@
 # What is new in Airwave
 
+## 0.7.9
+
+2027-01-01
+
+**Every version**
+
+- Every version of Airwave has this same number, so you can see that you have the newest one.
+
+**Android phones and tablets**
+
+- Choose the file from your VPN service on your phone or tablet, instead of opening it and copying what is in it.
+
 ## 0.7.8
 
 2026-12-31
