@@ -1,5 +1,39 @@
 # What is new in Airwave
 
+## 0.7.14
+
+2027-01-02
+
+**Every version**
+
+- Links that other people shared open the title in your own playlist.
+- The page of a movie or series now names every sound track once you have played it, and not only the first one that your provider tells of. Other episodes then say what they probably have.
+- The page of a movie or series now loads by itself once the VPN has connected, when you opened it before that.
+- A poster that is missing or doesn’t load now comes from another copy of the same title, or from its details once you have opened it. When you add a title without one to your favourites, Airwave looks for one.
+
+**Windows and Mac and Android phones and tablets**
+
+- Share a movie, series or episode with the share icon on its page. It copies a link that you can paste into a message, such as in WhatsApp. Whoever opens it finds the title in their own playlist.
+
+**Android phones and tablets**
+
+- The player has all its buttons along the bottom now, as on a computer, so nothing covers the middle of the picture.
+- The Back button no longer leaves Airwave from every page after you left it with Back once.
+- The menu of a movie or series has Find artwork and details, which looks that one title up online. Press and hold the title to open the menu.
+
+**TV**
+
+- Share a movie, series or episode with the Share button on its page. Your TV shows a code, and your phone can send the link on once it has scanned it.
+- The menu of a movie or series has Find artwork and details, which looks that one title up online. Hold OK on the title to open the menu.
+
+**Windows and Mac**
+
+- The menu of a movie or series has Find artwork and details, which looks that one title up online. Right-click the title to open the menu.
+
+**Phone remote**
+
+- The page of a movie or series on the phone remote has Find artwork and details too.
+
 ## 0.7.13
 
 2027-01-02
