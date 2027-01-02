@@ -1,5 +1,40 @@
 # What is new in Airwave
 
+## 0.7.15
+
+2027-01-02
+
+**Every version**
+
+- Switching playlists while details load no longer mixes up movies or series with the same provider number.
+- If the VPN is still connecting, the title page tells you straight away and loads the details when it connects.
+- Favourites, watched episodes and Continue watching stay with the same titles when a plain playlist changes order.
+- Airwave finds more missing posters, release dates and season numbers when your provider gives them in another field.
+
+**Android phones and tablets**
+
+- A downloaded movie no longer shows the story of a different movie from the playlist you have open.
+- Downloads remember where you stopped and what you watched even when another playlist is open.
+- Starting two downloads at the same moment no longer risks one replacing the other.
+- Downloaded movies and episodes stay linked to their title pages when a plain playlist changes order.
+
+**Phone remote**
+
+- A slow reply from the TV no longer reopens a title you left on the phone remote.
+
+**Windows and TV and Android phones and tablets**
+
+- Airwave can check for and download updates even when the VPN cannot connect.
+
+**Windows and Mac**
+
+- An interrupted save is less likely to lose your playlists, PIN or settings.
+
+**TV and Android phones and tablets**
+
+- An empty reply from your provider no longer clears your movies or series.
+- New episode alerts now check newly added favourites promptly and ignore incomplete lists of downloaded episodes.
+
 ## 0.7.14
 
 2027-01-02
