@@ -1,5 +1,13 @@
 # What is new in Airwave
 
+## 0.7.13
+
+2027-01-02
+
+**Every version**
+
+- The page of a movie or series now says which languages its sound is in, such as English, when your provider or your own server tells. Every episode in the list of a series says it too.
+
 ## 0.7.12
 
 2027-01-01
